@@ -1,0 +1,164 @@
+/* ======== RESET ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======== BASE ======== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ======== NAVBAR ======== */
+.navbar {
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #00bcd4;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover, .ativo {
+  color: #00bcd4;
+}
+
+/* ======== SEÇÕES ======== */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h1 span {
+  color: #00bcd4;
+}
+
+.foto-perfil {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* ======== BOTÕES ======== */
+.btn {
+  background: #00bcd4;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #008fa1;
+  transform: scale(1.05);
+}
+
+.btn-secundario {
+  background: #555;
+}
+
+.btn-secundario:hover {
+  background: #333;
+}
+
+/* ======== PROJETOS ======== */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* ======== FORMULÁRIO ======== */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #008fa1;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ======== RESPONSIVO ======== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card-container {
+    flex-direction: column;
+  }
+}
